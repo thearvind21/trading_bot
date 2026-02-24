@@ -1,0 +1,59 @@
+2026-02-24 14:00:12,626 - trading_bot - INFO - API Request to place order received: symbol='BTCUSDT' side='BUY' order_type='TAKE_PROFIT_MARKET' quantity=5000.0 price=1000000.0 stop_price=None
+2026-02-24 14:00:12,627 - trading_bot - ERROR - API API Execution failed: 500: BINANCE_API_KEY and BINANCE_API_SECRET must be set in .env file.
+2026-02-24 14:02:09,034 - trading_bot - INFO - API Request to place order received: symbol='BTCUSDT' side='BUY' order_type='LIMIT' quantity=0.0 price=None stop_price=None
+2026-02-24 14:02:09,034 - trading_bot - WARNING - API Validation Error: Quantity must be greater than 0: 0.0
+2026-02-24 14:04:03,389 - trading_bot - INFO - API Request to place order received: symbol='BTCUSDT' side='BUY' order_type='LIMIT' quantity=500.0 price=10000.0 stop_price=None
+2026-02-24 14:04:03,392 - trading_bot - ERROR - API API Execution failed: 500: BINANCE_API_KEY and BINANCE_API_SECRET must be set in .env file.
+2026-02-24 14:04:15,513 - trading_bot - INFO - API Request to place order received: symbol='BTCUSDT' side='BUY' order_type='LIMIT' quantity=500.0 price=10000.0 stop_price=None
+2026-02-24 14:04:21,412 - trading_bot - ERROR - API API Execution failed: 500: BINANCE_API_KEY and BINANCE_API_SECRET must be set in .env file.
+2026-02-24 14:18:07,577 - trading_bot - INFO - API Request to place order received: symbol='BTCUSDT' side='BUY' order_type='LIMIT' quantity=500.0 price=10000.0 stop_price=None
+2026-02-24 14:18:07,579 - trading_bot - ERROR - API API Execution failed: 500: BINANCE_API_KEY and BINANCE_API_SECRET must be set in .env file.
+2026-02-24 14:19:29,890 - trading_bot - INFO - API Request to place order received: symbol='BTCUSDT' side='BUY' order_type='LIMIT' quantity=500.0 price=10000.0 stop_price=None
+2026-02-24 14:19:29,892 - trading_bot - ERROR - API API Execution failed: 500: BINANCE_API_KEY and BINANCE_API_SECRET must be set in .env file.
+2026-02-24 14:21:36,314 - trading_bot - INFO - API Request to place order received: symbol='BTCUSDT' side='BUY' order_type='LIMIT' quantity=500.0 price=10000.0 stop_price=None
+2026-02-24 14:21:36,314 - trading_bot - ERROR - API API Execution failed: 500: BINANCE_API_KEY and BINANCE_API_SECRET must be set in .env file.
+2026-02-24 14:21:52,135 - trading_bot - INFO - API Request to place order received: symbol='BTCUSDT' side='BUY' order_type='LIMIT' quantity=500.0 price=10000.0 stop_price=None
+2026-02-24 14:21:52,952 - trading_bot - INFO - BinanceFuturesClient initialized.
+2026-02-24 14:21:52,952 - trading_bot - INFO - OrderManager initialized.
+2026-02-24 14:21:52,953 - trading_bot - INFO - Attempting to place BUY LIMIT order for 500.0 BTCUSDT.
+2026-02-24 14:21:53,343 - trading_bot - ERROR - API HTTP Error [400]: /fapi/v1/order payload: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 500.0, 'timeInForce': 'GTC', 'price': 10000.0, 'timestamp': 1771923112953, 'signature': '7572abd4ad87f163642650960fb2a7acae530f421de3adbf3ec6aac50f455eba'} | {'code': -2019, 'msg': 'Margin is insufficient.'}
+2026-02-24 14:21:53,344 - trading_bot - ERROR - Order placement failed for BTCUSDT: Binance API Error: {'code': -2019, 'msg': 'Margin is insufficient.'}
+2026-02-24 14:21:53,344 - trading_bot - ERROR - API API Execution failed: Binance API Error: {'code': -2019, 'msg': 'Margin is insufficient.'}
+2026-02-24 14:22:39,896 - trading_bot - INFO - API Request to place order received: symbol='BTCUSDT' side='BUY' order_type='LIMIT' quantity=500.0 price=10000.0 stop_price=None
+2026-02-24 14:22:40,566 - trading_bot - INFO - BinanceFuturesClient initialized.
+2026-02-24 14:22:40,567 - trading_bot - INFO - OrderManager initialized.
+2026-02-24 14:22:40,567 - trading_bot - INFO - Attempting to place BUY LIMIT order for 500.0 BTCUSDT.
+2026-02-24 14:22:40,903 - trading_bot - ERROR - API HTTP Error [400]: /fapi/v1/order payload: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 500.0, 'timeInForce': 'GTC', 'price': 10000.0, 'timestamp': 1771923160567, 'signature': '6fc8a4a629d5cd2895f151c5ebf3604303e948cd31751ed3a93a58e805c5f478'} | {'code': -2019, 'msg': 'Margin is insufficient.'}
+2026-02-24 14:22:40,903 - trading_bot - ERROR - Order placement failed for BTCUSDT: Binance API Error: {'code': -2019, 'msg': 'Margin is insufficient.'}
+2026-02-24 14:22:40,903 - trading_bot - ERROR - API API Execution failed: Binance API Error: {'code': -2019, 'msg': 'Margin is insufficient.'}
+2026-02-24 14:23:44,885 - trading_bot - INFO - API Request to place order received: symbol='BTCUSDT' side='BUY' order_type='LIMIT' quantity=50.0 price=100.0 stop_price=None
+2026-02-24 14:23:45,325 - trading_bot - INFO - BinanceFuturesClient initialized.
+2026-02-24 14:23:45,325 - trading_bot - INFO - OrderManager initialized.
+2026-02-24 14:23:45,326 - trading_bot - INFO - Attempting to place BUY LIMIT order for 50.0 BTCUSDT.
+2026-02-24 14:23:45,664 - trading_bot - ERROR - API HTTP Error [400]: /fapi/v1/order payload: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 50.0, 'timeInForce': 'GTC', 'price': 100.0, 'timestamp': 1771923225326, 'signature': 'e82464e27ac4ea7c7ce58306ca70f1db5147c2b897eaea20f955f0a45424e7e3'} | {'code': -4013, 'msg': 'Price less than min price.'}
+2026-02-24 14:23:45,664 - trading_bot - ERROR - Order placement failed for BTCUSDT: Binance API Error: {'code': -4013, 'msg': 'Price less than min price.'}
+2026-02-24 14:23:45,664 - trading_bot - ERROR - API API Execution failed: Binance API Error: {'code': -4013, 'msg': 'Price less than min price.'}
+2026-02-24 14:23:55,519 - trading_bot - INFO - API Request to place order received: symbol='BTCUSDT' side='BUY' order_type='LIMIT' quantity=0.05 price=100.0 stop_price=None
+2026-02-24 14:23:55,958 - trading_bot - INFO - BinanceFuturesClient initialized.
+2026-02-24 14:23:55,959 - trading_bot - INFO - OrderManager initialized.
+2026-02-24 14:23:55,959 - trading_bot - INFO - Attempting to place BUY LIMIT order for 0.05 BTCUSDT.
+2026-02-24 14:23:56,266 - trading_bot - ERROR - API HTTP Error [400]: /fapi/v1/order payload: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 0.05, 'timeInForce': 'GTC', 'price': 100.0, 'timestamp': 1771923235959, 'signature': 'fd91e0f8adec2a5bcd26c0977f4ce9ef1291babbde44a8d20adec17c9df641e8'} | {'code': -4013, 'msg': 'Price less than min price.'}
+2026-02-24 14:23:56,267 - trading_bot - ERROR - Order placement failed for BTCUSDT: Binance API Error: {'code': -4013, 'msg': 'Price less than min price.'}
+2026-02-24 14:23:56,267 - trading_bot - ERROR - API API Execution failed: Binance API Error: {'code': -4013, 'msg': 'Price less than min price.'}
+2026-02-24 14:24:04,332 - trading_bot - INFO - API Request to place order received: symbol='BTCUSDT' side='BUY' order_type='LIMIT' quantity=0.05 price=10000.0 stop_price=None
+2026-02-24 14:24:04,750 - trading_bot - INFO - BinanceFuturesClient initialized.
+2026-02-24 14:24:04,751 - trading_bot - INFO - OrderManager initialized.
+2026-02-24 14:24:04,751 - trading_bot - INFO - Attempting to place BUY LIMIT order for 0.05 BTCUSDT.
+2026-02-24 14:24:05,451 - trading_bot - INFO - API Response [Success]: /fapi/v1/order Status=200
+2026-02-24 14:24:05,451 - trading_bot - INFO - Order Placed successfully: ID=12517685663, Status=NEW, Exec=0.000 @ 0.00
+2026-02-24 14:28:13,604 - trading_bot - INFO - BinanceFuturesClient initialized.
+2026-02-24 14:28:13,922 - trading_bot - INFO - API Response [Success]: /fapi/v1/ping Status=200
+2026-02-24 14:29:21,994 - trading_bot - INFO - API Request to place order received: symbol='BTCUSDT' side='BUY' order_type='LIMIT' quantity=0.05 price=1000.0 stop_price=None
+2026-02-24 14:29:23,218 - trading_bot - INFO - BinanceFuturesClient initialized.
+2026-02-24 14:29:31,640 - trading_bot - INFO - OrderManager initialized.
+2026-02-24 14:29:31,640 - trading_bot - INFO - Attempting to place BUY LIMIT order for 0.05 BTCUSDT.
+2026-02-24 14:29:32,263 - trading_bot - ERROR - API HTTP Error [400]: /fapi/v1/order payload: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 0.05, 'timeInForce': 'GTC', 'price': 1000.0, 'timestamp': 1771923571640, 'signature': '9d4ef40fc487503eddaff43cfb265ce6a4a00d5e0ffad405bf7d7b4119755e7a'} | {'code': -4164, 'msg': "Order's notional must be no smaller than 100 (unless you choose reduce only)."}
+2026-02-24 14:29:36,937 - trading_bot - ERROR - Order placement failed for BTCUSDT: Binance API Error: {'code': -4164, 'msg': "Order's notional must be no smaller than 100 (unless you choose reduce only)."}
+2026-02-24 14:29:36,939 - trading_bot - ERROR - API API Execution failed: Binance API Error: {'code': -4164, 'msg': "Order's notional must be no smaller than 100 (unless you choose reduce only)."}
+2026-02-24 14:33:06,845 - trading_bot - INFO - BinanceFuturesClient initialized.
+2026-02-24 14:33:07,453 - trading_bot - INFO - API Response [Success]: /fapi/v1/ping Status=200
